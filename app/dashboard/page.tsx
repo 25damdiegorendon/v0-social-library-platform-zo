@@ -14,6 +14,9 @@ import {
   Settings,
   ChevronRight,
   Eye,
+  Trophy,
+  Zap,
+  Flame,
 } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
 import { SettingsPanel } from "@/components/settings-panel"
@@ -219,6 +222,52 @@ export default function DashboardPage() {
                 </div>
               </div>
             </div>
+
+            {/* Rewards quick card */}
+            <Link href="/recompensas" className="block">
+              <div className="rounded-xl border border-border bg-card p-5 transition-colors hover:border-primary/30 hover:bg-primary/5">
+                <div className="mb-3 flex items-center justify-between">
+                  <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
+                    <Trophy className="h-4 w-4 text-primary" />
+                    Recompensas
+                  </h3>
+                  <ChevronRight className="h-4 w-4 text-muted-foreground" />
+                </div>
+                <div className="flex items-center gap-4">
+                  <div>
+                    <div className="flex items-center gap-1.5">
+                      <Zap className="h-4 w-4 text-primary" />
+                      <span className="text-lg font-bold text-foreground">Nivel 6</span>
+                    </div>
+                    <p className="text-xs text-muted-foreground">Maestro Literario</p>
+                  </div>
+                  <div className="h-8 w-px bg-border" />
+                  <div>
+                    <div className="flex items-center gap-1.5">
+                      <Flame className="h-4 w-4 text-destructive" />
+                      <span className="text-lg font-bold text-foreground">22 dias</span>
+                    </div>
+                    <p className="text-xs text-muted-foreground">Racha actual</p>
+                  </div>
+                </div>
+              </div>
+            </Link>
+
+            {/* AI Chat quick access */}
+            <Link href="/chat-ia" className="block">
+              <div className="rounded-xl border border-dashed border-accent/30 bg-accent/5 p-5 text-center transition-colors hover:border-accent/50 hover:bg-accent/10">
+                <Sparkles className="mx-auto mb-2 h-6 w-6 text-accent" />
+                <p className="text-sm font-medium text-foreground">
+                  Letras IA
+                </p>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  Chatea con la IA sobre literatura
+                </p>
+                <Button size="sm" variant="outline" className="mt-3 text-xs bg-transparent">
+                  Iniciar conversacion
+                </Button>
+              </div>
+            </Link>
 
             {/* Quick proposal */}
             <div className="rounded-xl border border-dashed border-primary/30 bg-primary/5 p-5 text-center">
