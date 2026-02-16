@@ -37,6 +37,10 @@ import {
 } from "@/lib/rewards-data"
 import { cn } from "@/lib/utils"
 
+function fmtNum(n: number): string {
+  return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")
+}
+
 const iconMap: Record<string, React.ElementType> = {
   "book-open": BookOpen,
   "message-square": MessageSquare,
@@ -150,7 +154,7 @@ function LeaderboardRow({
         </p>
       </div>
       <div className="text-right">
-        <p className="text-sm font-bold text-foreground">{entry.xp.toLocaleString()}</p>
+        <p className="text-sm font-bold text-foreground">{fmtNum(entry.xp)}</p>
         <p className="text-[10px] text-muted-foreground">XP</p>
       </div>
     </div>
@@ -205,12 +209,12 @@ export default function RecompensasPage() {
             </div>
             <div className="space-y-1.5">
               <div className="flex justify-between text-xs text-muted-foreground">
-                <span>{r.totalXP.toLocaleString()} XP total</span>
-                <span>{r.xpToNextLevel.toLocaleString()} XP para nivel {r.level + 1}</span>
+                <span>{fmtNum(r.totalXP)} XP total</span>
+                <span>{fmtNum(r.xpToNextLevel)} XP para nivel {r.level + 1}</span>
               </div>
               <Progress value={progressPct} className="h-2.5" />
               <p className="text-[11px] text-muted-foreground">
-                Faltan {(r.xpNeededForLevel - r.xpInCurrentLevel).toLocaleString()} XP para{" "}
+                Faltan {fmtNum(r.xpNeededForLevel - r.xpInCurrentLevel)} XP para{" "}
                 <span className="font-medium text-foreground">{levels[r.level]?.name || "siguiente nivel"}</span>
               </p>
             </div>
@@ -280,7 +284,7 @@ export default function RecompensasPage() {
                   Ranking Global
                 </h3>
                 <span className="text-xs text-muted-foreground">
-                  Tu posicion: #{r.rank} de {r.totalUsers.toLocaleString()}
+                  Tu posicion: #{r.rank} de {fmtNum(r.totalUsers)}
                 </span>
               </div>
               <div className="space-y-1">
@@ -380,7 +384,7 @@ export default function RecompensasPage() {
                           {isCurrent && <span className="ml-2 text-[10px] text-primary/70">-- Nivel actual</span>}
                         </p>
                         <p className="text-xs text-muted-foreground">
-                          {level.minXP.toLocaleString()} - {level.maxXP < 99999 ? level.maxXP.toLocaleString() : "Infinito"} XP
+                          {fmtNum(level.minXP)} - {level.maxXP < 99999 ? fmtNum(level.maxXP) : "Infinito"} XP
                         </p>
                       </div>
                       {isCompleted && (
