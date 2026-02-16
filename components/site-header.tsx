@@ -13,6 +13,7 @@ import {
   LayoutDashboard,
   Shield,
   MessageSquare,
+  Users,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -22,6 +23,7 @@ const navigation = [
   { name: "Descubrir", href: "/", icon: BookOpen },
   { name: "Subir Extracto", href: "/subir", icon: PenLine },
   { name: "Mi Biblioteca", href: "/dashboard", icon: LayoutDashboard },
+  { name: "Amigos", href: "/amigos", icon: Users },
   { name: "Administrar", href: "/admin", icon: Shield },
 ]
 

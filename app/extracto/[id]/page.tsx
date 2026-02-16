@@ -11,6 +11,7 @@ import {
   Tag,
 } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
+import { SettingsPanel } from "@/components/settings-panel"
 import { InterpretationPanel } from "@/components/interpretation-panel"
 import { ForumThread } from "@/components/forum-thread"
 import { ScoreDisplay } from "@/components/score-display"
@@ -37,6 +38,7 @@ export default function ExcerptDetailPage({
   return (
     <div className="min-h-screen">
       <SiteHeader />
+      <SettingsPanel />
 
       <div className="mx-auto max-w-7xl px-4 py-6 lg:px-8">
         <Link

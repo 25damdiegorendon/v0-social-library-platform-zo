@@ -1,6 +1,7 @@
 import React from "react"
 import type { Metadata } from 'next'
 import { Lora, JetBrains_Mono } from 'next/font/google'
+import { AppThemeProvider } from "@/components/theme-provider"
 
 import './globals.css'
 
@@ -28,8 +29,10 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es" className={`${lora.variable} ${jetbrains.variable}`}>
-      <body className="font-sans antialiased">{children}</body>
+    <html lang="es" className={`${lora.variable} ${jetbrains.variable}`} data-color-theme="calido">
+      <body className="font-sans antialiased font-size-normal">
+        <AppThemeProvider>{children}</AppThemeProvider>
+      </body>
     </html>
   )
 }

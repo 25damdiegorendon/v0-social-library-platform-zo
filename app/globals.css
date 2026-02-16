@@ -47,6 +47,111 @@
     --literary-gold: 45 70% 50%;
     --literary-gold-foreground: 24 10% 10%;
   }
+
+  /* Oceano */
+  [data-color-theme="oceano"] {
+    --background: 210 40% 97%;
+    --foreground: 220 15% 10%;
+    --card: 210 35% 95%;
+    --card-foreground: 220 15% 10%;
+    --popover: 210 40% 97%;
+    --popover-foreground: 220 15% 10%;
+    --primary: 217 70% 45%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 20% 90%;
+    --secondary-foreground: 220 15% 15%;
+    --muted: 210 15% 92%;
+    --muted-foreground: 215 10% 45%;
+    --accent: 190 60% 40%;
+    --accent-foreground: 210 40% 98%;
+    --border: 210 20% 85%;
+    --input: 210 20% 85%;
+    --ring: 217 70% 45%;
+    --literary-gold: 200 70% 50%;
+    --literary-gold-foreground: 220 15% 10%;
+  }
+
+  /* Bosque */
+  [data-color-theme="bosque"] {
+    --background: 140 20% 97%;
+    --foreground: 150 15% 10%;
+    --card: 140 25% 94%;
+    --card-foreground: 150 15% 10%;
+    --popover: 140 20% 97%;
+    --popover-foreground: 150 15% 10%;
+    --primary: 150 50% 25%;
+    --primary-foreground: 140 20% 97%;
+    --secondary: 140 15% 90%;
+    --secondary-foreground: 150 15% 15%;
+    --muted: 140 10% 92%;
+    --muted-foreground: 145 8% 42%;
+    --accent: 80 45% 40%;
+    --accent-foreground: 140 20% 97%;
+    --border: 140 15% 82%;
+    --input: 140 15% 82%;
+    --ring: 150 50% 25%;
+    --literary-gold: 90 60% 45%;
+    --literary-gold-foreground: 150 15% 10%;
+  }
+
+  /* Noche */
+  [data-color-theme="noche"] {
+    --background: 230 20% 10%;
+    --foreground: 220 15% 90%;
+    --card: 230 18% 14%;
+    --card-foreground: 220 15% 90%;
+    --popover: 230 20% 12%;
+    --popover-foreground: 220 15% 90%;
+    --primary: 45 60% 55%;
+    --primary-foreground: 230 20% 10%;
+    --secondary: 230 15% 20%;
+    --secondary-foreground: 220 15% 85%;
+    --muted: 230 12% 18%;
+    --muted-foreground: 220 10% 55%;
+    --accent: 200 40% 50%;
+    --accent-foreground: 230 20% 10%;
+    --destructive: 0 55% 50%;
+    --destructive-foreground: 0 0% 95%;
+    --border: 230 12% 22%;
+    --input: 230 12% 22%;
+    --ring: 45 60% 55%;
+    --literary-gold: 45 60% 55%;
+    --literary-gold-foreground: 230 20% 10%;
+  }
+
+  /* Lavanda */
+  [data-color-theme="lavanda"] {
+    --background: 270 25% 97%;
+    --foreground: 270 15% 10%;
+    --card: 270 20% 95%;
+    --card-foreground: 270 15% 10%;
+    --popover: 270 25% 97%;
+    --popover-foreground: 270 15% 10%;
+    --primary: 270 55% 50%;
+    --primary-foreground: 270 25% 98%;
+    --secondary: 270 15% 90%;
+    --secondary-foreground: 270 15% 15%;
+    --muted: 270 10% 92%;
+    --muted-foreground: 270 8% 45%;
+    --accent: 320 45% 50%;
+    --accent-foreground: 270 25% 98%;
+    --border: 270 15% 85%;
+    --input: 270 15% 85%;
+    --ring: 270 55% 50%;
+    --literary-gold: 290 50% 55%;
+    --literary-gold-foreground: 270 15% 10%;
+  }
+}
+
+/* Font size scaling */
+.font-size-normal {
+  font-size: 16px;
+}
+.font-size-grande {
+  font-size: 18px;
+}
+.font-size-muy-grande {
+  font-size: 20px;
 }
 
 @layer base {
@@ -55,6 +160,7 @@
   }
   body {
     @apply bg-background text-foreground;
+    transition: background-color 0.3s ease, color 0.3s ease;
   }
 }
 
@@ -62,10 +168,10 @@
   .literary-highlight {
     background: linear-gradient(
       120deg,
-      hsl(45 70% 50% / 0) 0%,
-      hsl(45 70% 50% / 0.15) 10%,
-      hsl(45 70% 50% / 0.15) 90%,
-      hsl(45 70% 50% / 0) 100%
+      hsl(var(--literary-gold) / 0) 0%,
+      hsl(var(--literary-gold) / 0.15) 10%,
+      hsl(var(--literary-gold) / 0.15) 90%,
+      hsl(var(--literary-gold) / 0) 100%
     );
   }
 }

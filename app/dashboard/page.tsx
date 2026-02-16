@@ -16,6 +16,7 @@ import {
   Eye,
 } from "lucide-react"
 import { SiteHeader } from "@/components/site-header"
+import { SettingsPanel } from "@/components/settings-panel"
 import { ExcerptCard } from "@/components/excerpt-card"
 import { ScoreDisplay } from "@/components/score-display"
 import { Badge } from "@/components/ui/badge"
@@ -60,6 +61,7 @@ export default function DashboardPage() {
   return (
     <div className="min-h-screen">
       <SiteHeader />
+      <SettingsPanel />
 
       <div className="mx-auto max-w-7xl px-4 py-6 lg:px-8">
         {/* User profile header */}
