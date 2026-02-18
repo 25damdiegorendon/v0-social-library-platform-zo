@@ -22,43 +22,170 @@ const tagTree: TagNode[] = [
   {
     label: "Movimientos literarios",
     children: [
-      { label: "realismo magico" },
-      { label: "romanticismo" },
-      { label: "boom latinoamericano" },
-      { label: "generacion del 27" },
-      { label: "renacimiento" },
-      { label: "surrealismo" },
+      {
+        label: "Clasicos",
+        children: [
+          { label: "renacimiento" },
+          { label: "barroco" },
+          { label: "neoclasicismo" },
+        ],
+      },
+      {
+        label: "Modernos (s. XIX)",
+        children: [
+          { label: "romanticismo" },
+          { label: "realismo" },
+          { label: "naturalismo" },
+          { label: "modernismo" },
+        ],
+      },
+      {
+        label: "Contemporaneos (s. XX-XXI)",
+        children: [
+          { label: "generacion del 27" },
+          { label: "boom latinoamericano" },
+          { label: "realismo magico" },
+          { label: "surrealismo" },
+          { label: "existencialismo" },
+          { label: "postmodernismo" },
+        ],
+      },
     ],
   },
   {
     label: "Temas",
     children: [
-      { label: "amor" },
-      { label: "soledad" },
-      { label: "identidad mexicana" },
-      { label: "opresion" },
-      { label: "memoria" },
-      { label: "muerte" },
+      {
+        label: "Emociones",
+        children: [
+          { label: "amor" },
+          { label: "soledad" },
+          { label: "melancolia" },
+          { label: "esperanza" },
+          { label: "nostalgia" },
+        ],
+      },
+      {
+        label: "Sociedad",
+        children: [
+          { label: "opresion" },
+          { label: "identidad mexicana" },
+          { label: "guerra" },
+          { label: "clases sociales" },
+          { label: "feminismo" },
+          { label: "exilio" },
+        ],
+      },
+      {
+        label: "Existencia",
+        children: [
+          { label: "muerte" },
+          { label: "memoria" },
+          { label: "tiempo" },
+          { label: "destino" },
+          { label: "libertad" },
+        ],
+      },
+      {
+        label: "Naturaleza y cosmos",
+        children: [
+          { label: "paisaje" },
+          { label: "mar" },
+          { label: "noche" },
+          { label: "estaciones" },
+        ],
+      },
     ],
   },
   {
-    label: "Siglos",
+    label: "Epoca",
     children: [
-      { label: "siglo XVI" },
-      { label: "siglo XVII" },
-      { label: "siglo XIX" },
-      { label: "siglo XX" },
+      {
+        label: "Antes del s. XIX",
+        children: [
+          { label: "siglo XV" },
+          { label: "siglo XVI" },
+          { label: "siglo XVII" },
+          { label: "siglo XVIII" },
+        ],
+      },
+      {
+        label: "Siglos XIX - XXI",
+        children: [
+          { label: "siglo XIX" },
+          { label: "siglo XX" },
+          { label: "siglo XXI" },
+        ],
+      },
     ],
   },
   {
-    label: "Formas",
+    label: "Region",
     children: [
-      { label: "soneto" },
-      { label: "experimental" },
-      { label: "poesia lirica" },
-      { label: "apertura memorable" },
-      { label: "ensayo filosofico" },
-      { label: "tragedia" },
+      {
+        label: "Espana",
+        children: [
+          { label: "castilla" },
+          { label: "andalucia" },
+          { label: "cataluna" },
+          { label: "galicia" },
+        ],
+      },
+      {
+        label: "Latinoamerica",
+        children: [
+          { label: "mexico" },
+          { label: "colombia" },
+          { label: "argentina" },
+          { label: "chile" },
+          { label: "peru" },
+          { label: "cuba" },
+        ],
+      },
+    ],
+  },
+  {
+    label: "Formas y estilos",
+    children: [
+      {
+        label: "Verso",
+        children: [
+          { label: "soneto" },
+          { label: "poesia lirica" },
+          { label: "verso libre" },
+          { label: "haiku" },
+          { label: "romance" },
+          { label: "oda" },
+        ],
+      },
+      {
+        label: "Prosa",
+        children: [
+          { label: "apertura memorable" },
+          { label: "ensayo filosofico" },
+          { label: "cronica" },
+          { label: "experimental" },
+          { label: "epistolar" },
+        ],
+      },
+      {
+        label: "Dramatica",
+        children: [
+          { label: "tragedia" },
+          { label: "comedia" },
+          { label: "auto sacramental" },
+          { label: "monologo" },
+        ],
+      },
+    ],
+  },
+  {
+    label: "Premios y reconocimientos",
+    children: [
+      { label: "premio nobel" },
+      { label: "premio cervantes" },
+      { label: "premio nadal" },
+      { label: "premio romulo gallegos" },
     ],
   },
 ]

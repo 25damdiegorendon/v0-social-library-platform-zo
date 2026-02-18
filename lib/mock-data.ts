@@ -50,6 +50,78 @@ export type User = {
   joinedAt: string
 }
 
+export type Curiosity = {
+  fact: string
+  source: string
+}
+
+export const excerptCuriosities: Record<string, Curiosity[]> = {
+  "1": [
+    {
+      fact: "Garcia Marquez reescribio la primera frase de Cien anos de soledad mas de 40 veces antes de quedar satisfecho. Originalmente comenzaba en presente, pero el cambio al pluscuamperfecto ('habia de recordar') fue lo que le dio su magia temporal unica.",
+      source: "Entrevista con Plinio Apuleyo Mendoza, El olor de la guayaba (1982)",
+    },
+    {
+      fact: "El hielo que el coronel Buendia descubre de nino esta inspirado en la primera vez que Garcia Marquez, siendo nino en Aracataca, toco un bloque de hielo en la tienda de la United Fruit Company.",
+      source: "Vivir para contarla, autobiografia de Garcia Marquez (2002)",
+    },
+    {
+      fact: "Macondo toma su nombre de una finca bananera que Garcia Marquez vio de nino desde el tren. La palabra proviene de un arbol tropical llamado 'macondo' (Cavanillesia platanifolia).",
+      source: "Gerald Martin, Gabriel Garcia Marquez: A Life (2009)",
+    },
+  ],
+  "2": [
+    {
+      fact: "Las Rimas de Becquer no se publicaron hasta despues de su muerte en 1870. Sus amigos recopilaron los poemas de un manuscrito que el propio Becquer habia titulado 'El libro de los gorriones'.",
+      source: "Rafael Montesinos, Becquer: biografia e imagen (1977)",
+    },
+    {
+      fact: "Becquer sufria de tuberculosis y escribio muchas de sus rimas en periodos de convalecencia. La brevedad e intensidad de este poema refleja la economia expresiva que perfecciono durante su enfermedad.",
+      source: "Robert Pageard, Becquer: leyenda y realidad (1990)",
+    },
+  ],
+  "3": [
+    {
+      fact: "Lorca termino de escribir La casa de Bernarda Alba en junio de 1936, apenas dos meses antes de ser asesinado. La obra no se estreno hasta 1945 en Buenos Aires, casi 10 anos despues de su muerte.",
+      source: "Ian Gibson, Federico Garcia Lorca: A Life (1989)",
+    },
+    {
+      fact: "El personaje de Bernarda esta inspirado en una vecina real de Valderrubio (Granada) llamada Frasquita Alba, una mujer autoritaria que ejercia un control tirano sobre sus hijas.",
+      source: "Francisco Garcia Lorca, Federico y su mundo (1980)",
+    },
+  ],
+  "4": [
+    {
+      fact: "Octavio Paz escribio El laberinto de la soledad durante su estancia como diplomatico en Paris. La distancia de Mexico le permitio reflexionar con mayor claridad sobre la identidad mexicana.",
+      source: "Enrico Mario Santi, El acto de las palabras (1997)",
+    },
+    {
+      fact: "El ensayo fue una respuesta directa a los 'pachucos' (jovenes mexico-americanos) que Paz observo en Los Angeles en los anos 40, cuya identidad hibrida le fascino y le hizo cuestionar que significa ser mexicano.",
+      source: "Octavio Paz, Itinerario (1993)",
+    },
+  ],
+  "5": [
+    {
+      fact: "Garcilaso de la Vega murio a los 33 anos en combate, escalando una fortaleza en Provenza. Fue herido por una piedra lanzada desde lo alto y fallecio pocos dias despues, dejando una obra poetica breve pero revolucionaria.",
+      source: "Antonio Prieto, Garcilaso de la Vega (1975)",
+    },
+    {
+      fact: "Este soneto introduce el 'carpe diem' renacentista en la poesia espanola. Garcilaso adapto el modelo del italiano Petrarca pero lo enriquecio con una musicalidad y sensorialidad propias del paisaje castellano.",
+      source: "Elias Rivers, Garcilaso de la Vega: Poems (1966)",
+    },
+  ],
+  "6": [
+    {
+      fact: "Cortazar escribio el capitulo 7 de Rayuela como un ejercicio de escritura continua sin levantar la pluma. Queria que el texto fluyera como una caricia ininterrumpida, imitando con las palabras el acto que describe.",
+      source: "Evelyn Picon Garfield, Cortazar por Cortazar (1978)",
+    },
+    {
+      fact: "Rayuela puede leerse de al menos dos maneras: en orden lineal (capitulos 1-56) o siguiendo el 'tablero de direccion' que Cortazar propone (73-1-2-116-3...), creando una experiencia de lectura completamente distinta.",
+      source: "Julio Cortazar, Rayuela, Nota preliminar (1963)",
+    },
+  ],
+}
+
 export const mockExcerpts: Excerpt[] = [
   {
     id: "1",
