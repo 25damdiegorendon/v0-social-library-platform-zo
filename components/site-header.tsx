@@ -16,12 +16,14 @@ import {
   Users,
   Trophy,
   Sparkles,
+  Home,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { AuthModal } from "@/components/auth-modal"
 
 const navigation = [
+  { name: "Inicio", href: "/inicio", icon: Home },
   { name: "Descubrir", href: "/", icon: BookOpen },
   { name: "Subir Extracto", href: "/subir", icon: PenLine },
   { name: "Mi Biblioteca", href: "/dashboard", icon: LayoutDashboard },
